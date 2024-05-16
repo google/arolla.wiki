@@ -16,7 +16,7 @@ The library includes an evaluation engine and a rich set of operators to support
 *   [ ] An article on how to define a new type (with customization for Python)
 *   [ ] Glossary article for lambda operator
 *   [ ] Glossary article for backend/builtin/annotation operator
-*   [ ] Glossary article for `rl.abc.CompiledExpr`
+*   [ ] Glossary article for `arolla.abc.CompiledExpr`
 *   [ ] Glossary article for type inference
 *   [ ] Glossary article for type constraints
 *   [ ] Glossary article for derived types
