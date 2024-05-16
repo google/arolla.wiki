@@ -114,7 +114,7 @@ the expr preparation stage. It consists of:
     For example `M.core.get_second(M.core.make_tuple(x, y, z))` becomes just
     `y`.
 8.  Apply custom preprocessing using compiler extensions (see
-    [the section below](#compiler_extensions)). For example,
+    [the section below](#compiler-extensions)). For example,
     `M.core.map(M.math.add, L.x, L.y)` becomes `packed_core_map[M.math.add](L.x,
     L.y)` in order to hide `M.math.add` literal from the expression and avoid
     allocating a useless slot for it.
@@ -147,13 +147,13 @@ collecting a set of literals to initialize and a building sequence of
 *   Some special cases (with `BuiltinExprOperatorTag`) are handled separately.
     For example, for short circuit `where` operator we call compilation for each
     of the branches and insert `jump` operators between them. Some of them are
-    handled using [compiler extensions](#compiler_extensions).
+    handled using [compiler extensions](#compiler-extensions).
 
 We may add slots for intermediate values to the `FrameLayout` as we go. If slot
 is not needed for further evaluation, it may be reused for another intermediate
 value.
 
-### Compiler extensions {#compiler_extensions}
+### Compiler extensions
 
 To customize operator compilation one can register a compiler extension. Both of
 the compilation stages can be customized using `CompilerExtensionRegistry`:
